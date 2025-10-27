@@ -1,3 +1,4 @@
 ﻿# profile-app
 
-![Cat Script Output](cat_output.png)
+![Cat Script Output](Cat_Output.png)
+
